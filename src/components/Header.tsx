@@ -31,7 +31,7 @@ export function Header() {
 
           {/* Star badge */}
           <a
-            href="https://github.com/"
+            href="https://github.com/ahmedaw-official/portfolio"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Portfolio repository"
