@@ -1,5 +1,6 @@
 import { motion } from 'framer-motion';
 import { ArrowUpRight, ExternalLink, Github } from 'lucide-react';
+import { Link } from 'react-router-dom';
 import { useTheme } from '@/hooks/useTheme';
 import { PROJECTS, type Project } from '@/lib/data';
 
@@ -96,10 +97,10 @@ export function Projects({ count = 4, showHeader = true }: ProjectsProps) {
               <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-zinc-500">Selected Work</p>
               <h2 className={`mt-2 font-serif text-4xl tracking-tight sm:text-5xl ${isDark ? 'text-zinc-100' : 'text-zinc-900'}`}>Projects</h2>
             </div>
-            <a href="/projects" className={`group inline-flex items-center gap-1 text-sm font-medium ${isDark ? 'text-zinc-400 hover:text-zinc-100' : 'text-zinc-500 hover:text-zinc-900'}`}>
+            <Link to="/projects" className={`group inline-flex items-center gap-1 text-sm font-medium ${isDark ? 'text-zinc-400 hover:text-zinc-100' : 'text-zinc-500 hover:text-zinc-900'}`}>
               View All
               <ArrowUpRight size={16} className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-            </a>
+            </Link>
           </div>
         )}
         <div className={`${showHeader ? 'mt-8' : 'mt-4'} grid grid-cols-1 gap-5 sm:grid-cols-2`}>
